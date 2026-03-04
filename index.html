@@ -1,83 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Online Store | Home</title>
+  <title>MarketPro | Digital Marketing Agency</title>
   <link rel="stylesheet" href="style.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
 </head>
+
 <body>
+
+  <!-- ===== HEADER ===== -->
   <header>
     <nav class="navbar">
-      <h1 class="logo">ShopEase</h1>
+      <div class="logo">MarketPro Digital</div>
+
       <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="product.html">Products</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="contact.html">Contact</a></li>
       </ul>
+
+      <div class="icons">
+        <i class="fas fa-user"></i>
+        <i class="fas fa-shopping-cart"></i>
+      </div>
     </nav>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <h2>Welcome to ShopEase</h2>
-    <p>Your one-stop shop for premium fashion and luxury accessories.</p>
-    <a href="products.html" class="btn">Shop Now</a>
-  </section>
-
-  <!-- Featured Categories -->
-  <section class="categories">
-    <h2>Featured Categories</h2>
-    <p>Explore our exclusive collection of top-quality products.</p>
-
-    <div class="category-grid">
-      <div class="category-card">
-        <img src="bag.jpg" alt="Bags">
-        <h3>Master Quality Bags</h3>
+  <main>
+   
+    <section id="home" class="hero" style="background: url('background.jpg') center/cover no-repeat; position: relative;">
+      <div class="overlay"
+        style="position:absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5);"></div>
+      <div class="hero-content" style="position: relative; color: #fff; text-align: center; padding: 150px 20px;">
+        <h1 style="font-size: 3rem;">Grow Your Business Online</h1>
+        <p style="font-size: 1.3rem; max-width: 700px; margin: 20px auto;">Professional digital marketing solutions to
+          boost your brand, sales & traffic.</p>
+        <a href="#cta" class="cta-btn" style="background: #007BFF; color: #fff;">Book a Free Consultation</a>
       </div>
-      <div class="category-card">
-        <img src="shoes.jpg" alt="Shoes">
-        <h3>Luxury Shoes</h3>
+    </section>
+  
+   
+    <section id="services" class="services">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fas fa-chart-line"></i>
+          <h3>SEO Optimization</h3>
+          <p>Boost your search engine rankings and attract qualified traffic.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-bullhorn"></i>
+          <h3>Social Media Marketing</h3>
+          <p>Reach your audience with campaigns on Instagram, Facebook, and TikTok.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-ad"></i>
+          <h3>Online Advertising</h3>
+          <p>Drive conversions with Google Ads, Facebook Ads & retargeting.</p>
+        </div>
       </div>
-      <div class="category-card">
-        <img src="watch.jpg" alt="Watches">
-        <h3>Rolex Watches</h3>
+    </section>
+  
+   
+    <section id="why-us" class="why-us">
+      <h2>Why Choose MarketPro</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <i class="fas fa-shipping-fast"></i>
+          <h3>Fast Results</h3>
+          <p>We implement strategies that deliver measurable results quickly.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-certificate"></i>
+          <h3>Expert Team</h3>
+          <p>Certified marketers and strategists with years of industry experience.</p>
+        </div>
+        <div class="why-card">
+          <i class="fas fa-lock"></i>
+          <h3>Secure & Transparent</h3>
+          <p>We provide full reporting and maintain transparency in all campaigns.</p>
+        </div>
       </div>
-      <div class="category-card">
-        <img src="ring.jpg" alt="Rings">
-        <h3>Golden Rings</h3>
+    </section>
+  
+   
+    <section id="portfolio" class="portfolio">
+      <h2>Case Studies</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <img src="case1.jpg" alt="Client A Traffic Boost" loading="lazy">
+          <h3>Client A</h3>
+          <p>Increased traffic by 250% in 3 months.</p>
+        </div>
+        <div class="portfolio-card">
+          <img src="case2.jpg" alt="Client B Online Sales Boost" loading="lazy">
+          <h3>Client B</h3>
+          <p>Boosted online sales by 180%.</p>
+        </div>
+        <div class="portfolio-card">
+          <img src="case3.jpg" alt="Client C Social Engagement Growth" loading="lazy">
+          <h3>Client C</h3>
+          <p>Social engagement grew by 400%.</p>
+        </div>
       </div>
-      <div class="category-card">
-        <img src="glass.jpg" alt="Glasses">
-        <h3>Stylish Glasses</h3>
+    </section>
+  
+    
+    <section id="testimonials" class="testimonials" style="background: #007BFF; color: #fff; padding: 80px 50px;">
+      <h2>What Our Clients Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>"MarketPro helped us grow our online sales by 180%! Highly recommend their team."</p>
+          <h4>- Sarah L., E-commerce Owner</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"Their SEO strategies increased our website traffic tremendously in just 3 months."</p>
+          <h4>- John D., Marketing Manager</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"Professional, fast, and results-driven. We couldn't ask for better digital marketing partners."</p>
+          <h4>- Emily R., Startup Founder</h4>
+        </div>
       </div>
-      <div class="category-card">
-        <img src="bag.jpg" alt="Belts">
-        <h3>Premium Belts</h3>
+    </section>
+  
+    
+    <section id="cta" class="cta" style="background: url('cta-bg.jpg') center/cover no-repeat; position: relative;">
+      <div class="overlay"
+        style="position:absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.6);"></div>
+      <div class="cta-content" style="position: relative; color:#fff; text-align:center; padding:100px 20px;">
+        <h2>Ready to Grow Your Business?</h2>
+        <p>Schedule a free consultation with our expert team today and start achieving real results online.</p>
+        <a href="#contact" class="cta-btn" style="background:#007BFF; color:#fff;">Book Your Free Consultation</a>
       </div>
-      <div class="category-card">
-        <img src="wallet.jpg" alt="Wallet">
-        <h3> Louis Vuitton Wallet </h3>
+    </section>
+  </main>
+  
+  
+  <footer style="background:#222; color:#fff; padding:40px 20px;">
+    <div style="max-width:1200px; margin:auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px;">
+      <div>
+        <h3>MarketPro</h3>
+        <p>Professional digital marketing agency helping businesses grow online.</p>
+        <p>© 2026 MarketPro | All Rights Reserved</p>
       </div>
-      <div class="category-card">
-        <img src="hat.jpg" alt="Hat">
-        <h3> Winter Hat </h3>
+      <div>
+        <h4>Quick Links</h4>
+        <ul style="list-style:none;">
+          <li><a href="#home" style="color:#fff; text-decoration:none;">Home</a></li>
+          <li><a href="#services" style="color:#fff; text-decoration:none;">Services</a></li>
+          <li><a href="#portfolio" style="color:#fff; text-decoration:none;">Portfolio</a></li>
+          <li><a href="#testimonials" style="color:#fff; text-decoration:none;">Testimonials</a></li>
+        </ul>
       </div>
-      <div class="category-card">
-        <img src="shirts.jpeg" alt="Shirt">
-        <h3> Shitr & Dresses </h3>
-      </div>
-      <div class="category-card">
-        <img src="winter.jpg" alt="Winter">
-        <h3> Winter Apparels </h3>
+      <div>
+        <h4>Follow Us</h4>
+        <div style="display:flex; gap:15px;">
+          <a href="#" style="color:#fff;"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" style="color:#fff;"><i class="fab fa-twitter"></i></a>
+          <a href="#" style="color:#fff;"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" style="color:#fff;"><i class="fab fa-instagram"></i></a>
+        </div>
       </div>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 ShopEase. All rights reserved.</p>
   </footer>
-</body>
-</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketPro - Portfolio</title>
+
+  <style>
+    /* RESET + BODY */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f9;
+    }
+
+    /* HEADER + NAVBAR */
+    header {
+      background: #275889;
+      color: white;
+      padding: 15px 50px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #00c3ff;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #555;
+    }
+
+    /* PORTFOLIO GRID */
+    .portfolio-container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 40px 0;
+    }
+
+    /* PORTFOLIO CARD */
+    .portfolio-img {
+    width: 100%;           /* card ke full width ke liye */
+    height: 250px;         /* fixed height for good visibility */
+    background-size: cover;      /* image fully cover kare div */
+    background-position: center; /* center image */
+    background-repeat: no-repeat;
+    transition: transform 0.4s ease;
+}
+    .portfolio-card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* IMAGE WITH BACKGROUND */
+    .portfolio-img {
+    width: 40%;           /* card ke width ke hisaab se */
+    height: 100px;         /* desired height */
+    background-size: cover;      /* image cover kare fully */
+    background-position: center; /* center me rahe */
+    background-repeat: no-repeat;
+    transition: transform 0.4s ease;
+}
+
+    .portfolio-card:hover .portfolio-img {
+    transform: scale(1.1);
+}
+
+    /* CARD CONTENT */
+    .portfolio-content {
+      padding: 20px;
+    }
+
+    .portfolio-content h3 {
+      margin-bottom: 10px;
+    }
+
+    .portfolio-content p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #0a2540;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* RESPONSIVE CHECK */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="navbar">
+      <h2>MarketPro</h2>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h1>Our Portfolio</h1>
+    <p>Take a look at some of our recent marketing projects and success stories.</p>
+  </div>
+
+  <div class="portfolio-container">
+
+    <div class="portfolio-card">
+      <div class="portfolio-img" style="background-image: url('seo\ \(2\).png');"></div>
+      <div class="portfolio-content">
+        <h3>SEO Campaign</h3>
+        <p>Increased organic traffic by 70% within 4 months for an eCommerce brand.</p>
+      </div>
+    </div>
+
+    <div class="portfolio-card">
+      <div class="portfolio-img" style="background-image: url('facebook\ \(2\).png');"></div>
+      <div class="portfolio-content">
+        <h3>Facebook Ads</h3>
+        <p>Generated 300+ high-quality leads in 30 days for a real estate client.</p>
+      </div>
+    </div>
+
+    <div class="portfolio-card">
+      <div class="portfolio-img" style="background-image: url('bullhorn.png');"></div>
+      <div class="portfolio-content">
+        <h3>Brand Awareness</h3>
+        <p>Improved brand engagement by 150% through social media marketing.</p>
+      </div>
+    </div>
+
+    <div class="portfolio-card">
+      <div class="portfolio-img" style="background-image: url('email.png');"></div>
+      <div class="portfolio-content">
+        <h3>Email Marketing</h3>
+        <p>Achieved 35% open rate and boosted sales through targeted email campaigns.</p>
+      </div>
+    </div>
+
+    <div class="portfolio-card">
+      <div class="portfolio-img" style="background-image: url('google.png');"></div>
+      <div class="portfolio-content">
+        <h3>Google Ads</h3>
+        <p>Reduced cost-per-click by 40% while increasing conversions.</p>
+      </div>
+    </div>
+
+    <div class="portfolio-card">
+      <div class="portfolio-img" style="background-image: url('leads.png');"></div>
+      <div class="portfolio-content">
+        <h3>Lead Generation</h3>
+        <p>Provided 500+ verified business leads for B2B outreach campaigns.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 MarketPro. All Rights Reserved.
+  </footer>
+
+</body>
+
+</html>
